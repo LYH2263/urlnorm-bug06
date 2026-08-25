@@ -24,6 +24,7 @@ func RunPipeline(raw string, cfg Config) (*Context, error) {
 		return ctx, err
 	}
 	ensured := strings.TrimSpace(raw)
+	ensured = urlparse.EnsureScheme(ensured, cfg.DefaultScheme)
 	parts, err := urlparse.Split(ensured)
 	if err != nil {
 		return ctx, err
