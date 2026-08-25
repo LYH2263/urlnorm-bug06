@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; margin: 1.5rem; background: #f8f9fb; }
+header { margin-bottom: 1rem; }
+.compare-panel { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+.row { display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem; }
+.row label { width: 60px; font-weight: 600; }
+.row input { flex: 1; padding: 6px 10px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+th { background: #eef2ff; }
+tr.match td { background: #ecfdf5; }
+tr.diff td { background: #fef2f2; }
+pre { background: #f4f4f4; padding: 0.75rem; overflow: auto; }
+button { margin-right: 0.5rem; margin-top: 0.5rem; }

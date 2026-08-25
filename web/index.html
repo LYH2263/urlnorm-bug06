@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <title>urlnorm 规范化对比</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+  <header>
+    <h1>urlnorm URL 规范化对比表</h1>
+    <p id="health"></p>
+  </header>
+  <section class="compare-panel">
+    <div class="row">
+      <label>URL A</label>
+      <input id="urlA" placeholder="https://Example.COM:443/path?b=2&a=1"/>
+    </div>
+    <div class="row">
+      <label>URL B</label>
+      <input id="urlB" placeholder="http://example.com/path/?a=1&b=2"/>
+    </div>
+    <button id="compare">对比规范化</button>
+    <button id="normalizeA">仅规范化 A</button>
+  </section>
+  <table id="cmpTable">
+    <thead>
+      <tr>
+        <th>字段</th>
+        <th>URL A 规范化</th>
+        <th>URL B 规范化</th>
+        <th>一致</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <pre id="meta"></pre>
+  <script src="/static/app.js"></script>
+</body>
+</html>
