@@ -1,11 +1,11 @@
-        # go-urlnorm
+本项目为 Go 库/组件（含配套管理页）：URL 规范化与资源等价判定，配套 urlnormd。
 
-        URL 规范化与资源等价判定库组件 + urlnormd 对比管理页
+# go-urlnorm
 
 ## Build / Test
 
-        ```text
-        go build ./...
-        go test ./... -count=1
-        go run ./cmd/urlnormd -addr :8243
-        ```
+```text
+go build ./...
+go test ./... -count=1
+go run ./cmd/urlnormd -addr :8243
+```
